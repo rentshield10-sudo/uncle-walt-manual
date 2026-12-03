@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Thank you | Uncle Walt's Backyard Survival Manual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Oswald:wght@500;600&family=Merriweather:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#141c2b;--paper:#f3ead8;--tan:#c9a46a;--rust:#a8432a;--ink:#2a2620;--muted:#6b6256}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 Merriweather,Georgia,serif;color:var(--ink);background:var(--paper)}
+header{background:var(--navy);color:var(--paper);text-align:center;padding:60px 20px 50px}
+.kick{font:600 14px/1 Oswald,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+h1{font:400 clamp(34px,6vw,56px)/1.1 "Alfa Slab One",Georgia,serif;margin:14px 0 10px;color:#f5ecd9}
+header p{color:#d9cfbd;margin:0}
+main{max-width:680px;margin:-30px auto 60px;padding:0 20px}
+.card{background:#fffaf0;border:2px dashed var(--tan);border-radius:8px;padding:36px 30px;text-align:center}
+.card img{width:180px;height:auto;margin:0 auto 20px;box-shadow:0 10px 24px rgba(0,0,0,.25);border-radius:2px}
+.btn{display:inline-block;background:var(--rust);color:#fff;font:600 20px/1 Oswald,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:20px 34px;border-radius:6px;text-decoration:none;box-shadow:0 4px 0 #6f2a19}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible{outline:3px solid var(--tan);outline-offset:3px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.tips{margin-top:36px}.tips h2{font:400 26px "Alfa Slab One";color:var(--navy);margin:0 0 10px}
+.tips li{margin:8px 0}
+.sig{font:600 38px Caveat,cursive;color:var(--navy);margin-top:24px}
+footer{text-align:center;font-size:13px;color:var(--muted);padding:0 20px 40px}
+</style>
+</head>
+<body>
+<header>
+ <div class="kick">Order complete</div>
+ <h1>Thank you, partner.</h1>
+ <p>Your copy of the Backyard Survival Manual is ready.</p>
+</header>
+<main>
+ <div class="card">
+  <img src="img/p001.jpg" alt="Cover of Uncle Walt's Backyard Survival Manual">
+  <a class="btn" id="download" href="#">Download the PDF</a>
+  <p class="note" id="dl-note">Save it to your phone and your computer, so you have it when the power's out.</p>
+ </div>
+ <div class="tips">
+  <h2>Before you close this page</h2>
+  <ul>
+   <li><b>Save the file somewhere you'll find it offline</b>: your phone's Files app and a USB stick in the kitchen drawer.</li>
+   <li><b>Print the checklists</b> at the end of each section. They're made to be ticked off with a pencil.</li>
+   <li><b>Start with Chapter 1, hack #1.</b> Do one hack this week, then another next week.</li>
+   <li>Trouble downloading? Reply to your PayPal receipt email and we'll send it over.</li>
+  </ul>
+  <div class="sig">Uncle Walt</div>
+ </div>
+</main>
+<footer>&copy; 2026 Uncle Walt Prepares. Your copy is for your household only; please don't share or resell it.</footer>
+<script>
+// Set this to the PDF download link (e.g. a Google Drive "anyone with the link" file). Until then the button explains.
+const DOWNLOAD_URL = "";
+const a = document.getElementById("download");
+if (DOWNLOAD_URL) a.href = DOWNLOAD_URL;
+else a.addEventListener("click", e => {
+  e.preventDefault();
+  document.getElementById("dl-note").textContent = "Your download link is on its way by email. If it doesn't arrive within a few hours, reply to your PayPal receipt.";
+});
+</script>
+</body>
+</html>
